@@ -1,4 +1,3 @@
-# Test Story Documentation
 
 ## Test Epic
 
